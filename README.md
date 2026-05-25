@@ -38,7 +38,7 @@ DistilBERT was selected because it is smaller and faster than full BERT while st
 - Hugging Face Model: https://huggingface.co/Mithunkumar229/distilbert-goodreads-genres
 - W&B Project Dashboard: https://wandb.ai/mithunkumar229-servicenow/mlops-assignment2
 - W&B Run: https://wandb.ai/mithunkumar229-servicenow/mlops-assignment2/runs/dwquse2b
-- Kaggle Notebook: ADD_YOUR_PUBLIC_KAGGLE_NOTEBOOK_LINK_HERE
+- Kaggle Notebook: https://www.kaggle.com/code/mithunkumar229/notebookb53a1b0ba4
 
 ## Notes
 
